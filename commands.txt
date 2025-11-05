@@ -1,0 +1,14 @@
+Install Gcloud cli in command prompt
+Downloaded Google CLoud CLI in Downloads folder : https://docs.cloud.google.com/sdk/docs/install
+Commands:
+tar -xf google-cloud-cli-darwin-arm.tar.gz
+./google-cloud-sdk/bin/gcloud auth application-default login
+./google-cloud-sdk/bin/gcloud auth application-default set-quota-project gen-ai-training-476514
+
+Google account:
+genai_learner1@appliedgenerativesolutions.com
+GenAIR0cks
+
+Streamlit:
+streamlit run streamlit_chatbot.py   
+
